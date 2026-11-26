@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Kritharth’s developer portfolio, featuring DropBridge and its browser-to-browser transfer workflow."><meta name="theme-color" content="#151021"><title>Kritharth | Developer Portfolio</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap"><a class="brand" href="#"><b>◆</b> krxt-io</a><div><a href="#work">Work</a><a href="#tools">Tools</a><a href="https://github.com/krxt-io">GitHub</a></div></nav></header>
+<main class="wrap" id="main">
+<section class="hero">
+<div><p class="eyebrow"><span>▸</span> DEVELOPER &amp; OPEN-SOURCE CONTRIBUTOR</p><h1>Hey, I’m<br><em>Kritharth.</em></h1><p class="lead">I build web apps and like getting the pieces behind the interface right, from APIs to data and browser connections.</p><div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn" href="https://github.com/krxt-io">GitHub profile</a></div></div>
+<figure class="scene"><img src="rooftop.png" width="1254" height="1254" alt="Pixel-art rooftop coding studio at dusk"><figcaption><span>✦</span> Pixel rooftop from my GitHub profile</figcaption></figure>
+</section>
+<section id="work" class="section">
+<p class="eyebrow">SELECTED WORK</p><h2>DropBridge</h2>
+<p class="lead">Send a file straight from one browser to another. Enter the same transfer password on both devices and let them connect.</p>
+<div class="project">
+<figure class="shot"><div class="window" aria-hidden="true"><i></i><i></i><i></i><span>dropbridge / direct</span></div><img src="dropbridge.png" alt="DropBridge Direct Send screen showing the file picker and transfer password" loading="lazy"></figure>
+<div class="case"><div class="toggles" aria-label="Explore DropBridge features">
+<button type="button" aria-pressed="true" data-case="transfer">Direct Send</button>
+<button type="button" aria-pressed="false" data-case="pads">Shared pads</button>
+<button type="button" aria-pressed="false" data-case="qr">QR Studio</button>
+</div>
+<div class="case-copy" aria-live="polite"><h3 id="case-title">Files go device to device</h3><p id="case-text">The server helps the browsers find each other using encrypted pairing details. WebRTC carries the file directly, so the file never needs an upload destination.</p></div>
+<ul class="tags"><li>JavaScript</li><li>WebRTC</li><li>Node.js</li><li>Web Crypto</li></ul>
+<div class="actions"><a class="btn primary" href="https://dropbridge-lime.vercel.app/">Launch demo</a><a class="btn" href="https://github.com/krxt-io/dropbridge">View source</a></div>
+</div></div>
+</section>
+<section class="section lab" id="lab">
+<div class="lab-intro"><p class="eyebrow">INTERACTIVE DEMO</p><h2>Follow the file.</h2><p class="lead">Run a simulated DropBridge transfer and watch what happens between the two browsers.</p><button class="btn primary" id="run-transfer" type="button">Send a sample file</button></div>
+<div class="lab-console" id="lab-console" data-phase="idle"><div class="window"><i></i><i></i><i></i><span>dropbridge / transfer trace</span></div>
+<div class="lab-wire" aria-hidden="true"><div class="lab-device"><span class="screen">A</span><span>Sender</span></div><div class="track"><span class="packet"></span></div><div class="lab-device"><span class="screen">B</span><span>Receiver</span></div></div>
+<ol class="trace" aria-label="Transfer stages"><li>Check password</li><li>Connect browsers</li><li>Deliver sample</li></ol>
+<p id="lab-status" role="status">Ready to send a sample. No file is needed.</p></div>
+</section>
+<section id="tools" class="section tools"><div><p class="eyebrow">TECH STACK</p><h2>Tools I build with</h2></div><div class="tool-grid">
+<div><h3>Frontend</h3><ul class="tags"><li>JavaScript</li><li>React</li><li>TypeScript</li></ul></div>
+<div><h3>Backend</h3><ul class="tags"><li>Node.js</li><li>Express</li><li>Python</li><li>FastAPI</li></ul></div>
+<div><h3>Data and tooling</h3><ul class="tags"><li>MongoDB</li><li>SQL</li><li>Git</li></ul></div>
+</div></section>
+</main>
+<footer class="wrap"><span>◆ &nbsp; Kritharth</span><a href="https://github.com/krxt-io?tab=repositories">Browse my GitHub repositories</a></footer>
+</body></html>
